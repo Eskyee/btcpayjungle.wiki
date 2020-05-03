@@ -15,7 +15,7 @@ Trust Is Granted, Not Earned. ... Trust is one of the most critical elements of 
 
 
 
-Love JungleLab & Our BTCPay Community x
+Love JungleLab & BTCPayJungle Community x
 
 
  
