@@ -1,4 +1,4 @@
-Welcome to the **BTCPay** **Jungle Server** wiki! forked from btcpayserver/btcpayserver
+Welcome to the **BTCPay** **Jungle Server** wiki! forked from btcpayserver/btcpayserver dec 2017
  
 a cross platform, decentralised self-hosted server compatible with Bitpay API
 
